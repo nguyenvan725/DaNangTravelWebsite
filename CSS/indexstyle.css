@@ -1,0 +1,237 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-logo{
+    width: 20%;
+}
+.content-menu{
+    width: 50%;
+}
+.content-search{
+    width: 30%;
+}
+.content-logo img{
+    width: 70px;
+    height: 70px;
+}
+
+
+
+
+
+.content-menu li{
+    list-style: none;
+}
+.content-menu a {
+    text-decoration: none;
+    color: #518CA6;
+}
+
+.content-menu ul{
+     display: flex;
+     justify-content: space-between;
+     
+}
+.content-search button{
+    color: white;
+background-color: black;
+
+}
+.content-search form{
+    margin-left: 47%;
+    margin-top: 15px;
+}
+
+
+
+
+.content-first{
+    display: flex;
+}
+.content-left-banner{
+    width: 66%;
+}
+.content-right-banner{
+    width: 33%;
+}
+.content-right-banner{
+    margin-left: 0.5%;
+}
+.content-left-banner img{
+    width: 99%;
+    height: 470px;
+}
+.item-detail-content{
+    display: flex;
+}
+.content-right-banner{
+        margin-top: 0px;
+}
+
+.item-detail-content p{
+    margin-top: 0px;
+}
+.item-detail-content img{
+    width: 33%;
+    height: 100px;
+   
+}
+.item-detail-content div{
+    width: 66%;
+    
+}
+.item-detail-content div{
+   margin-left: 3%;
+    
+}
+
+.content-right-banner h1{
+    color: #07A0C6;
+     margin-top: 0%;
+         
+}
+
+.price{
+    color: orange;
+}
+
+
+.content-title-hotel{
+    text-align: center;
+    color: #07A0C6;
+}
+.detail-content-hotel-left-right{
+    display: flex;
+}
+
+.content-left-image-hotel{
+    width: 60%;
+}
+.content-Booking-Information{
+     width: 40%;
+     background-color: #E8E4E3;
+}
+.content-left-image-hotel img{
+    width: 98%;
+}
+.content-Booking-Information h3{
+    color: orange;
+    text-align: center;
+    margin-top: 30px;
+   
+}
+
+.booktour{
+    width: 17%;
+   
+    background: orange;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    padding-top: 0.05px;
+     padding-bottom: 0.05px;
+      font-weight: bold;
+   
+}
+.content-tour select{
+    width: 41%;
+    height: 21.2px;
+margin-left: 16.5%;
+
+}
+.content-tour{
+   margin-bottom: 40px;
+ 
+}
+
+.number-of-people input{
+    margin-left: 0.5%;
+    width: 40%;
+}
+.number-of-people{
+ margin-bottom: 40px;
+}
+
+.departure-day input{
+    margin-left: 4.7%;
+    width: 40%;
+}
+.departure-day {
+     margin-bottom: 40px;
+}
+
+.end-date input{
+    margin-left: 10.5%;
+    width: 40%;
+}
+
+.end-date {
+    margin-bottom: 40px;
+}
+.fullname input{
+    margin-left: 9.3%;
+    width: 40%;
+}
+.fullname {
+     margin-bottom: 40px;
+}
+.phone input{
+    margin-left: 13.3%;
+    width: 40%;
+}
+.phone {
+    margin-bottom: 40px;
+}
+
+
+.content-box{
+    margin-left: 8%;
+    margin-top: 60px;
+}
+
+.booktour{
+    margin-left: 43%;
+}
+
+.feedback{
+    text-align: center;
+    color: #07A0C6;
+}
+.detail-of-content-feedback{
+    display: flex;
+    justify-content: space-around;
+}
+.detail-of-content-feedback div img{
+    border-radius: 100px;
+  
+}
+.detail-of-content-feedback div {
+   
+    text-align: center;
+
+}
+.image-anh-feedback{
+    width: 12%;
+}
+
+
+
+
+
+
+.left-right-footer{
+    display: flex;
+    justify-content: space-around;
+}
+.copyright{
+    text-align: center;
+    margin-bottom: 0px;
+    padding-bottom: 10px;
+}
+.footer{
+    background-color: #07A0C6 ;
+    color: white;
+}
+
